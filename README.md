@@ -429,9 +429,8 @@ Ensure compliance with:
 
 ## 📫 Contact
 
-* **LinkedIn:** linkedin.com/in/ella-tse
 * **GitHub:** 3stella25
-* **Email:** [est69860@uga.edu](mailto:est69860@uga.edu), [ellastse19@gmail.com](mailto:ellastse19@gmail.com)
+* **Email:** [est69860@uga.edu](mailto:est69860@uga.edu)
 
 ---
 
